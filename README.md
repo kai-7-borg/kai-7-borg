@@ -1,4 +1,5 @@
 ## Hi there 👋
+This is Kai.7!! I am from the country of Himalaya-Nepal. Love y'all. I am new to this, though am 2 decades old, never late to start something new right? See ya..
 
 <!--
 **kai-7-borg/kai-7-borg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
